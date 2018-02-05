@@ -1,7 +1,3 @@
-:toc: macro
-:toc-title:
-:toclevels: 99
-
 # Title
 
 ## 1/31/2018
