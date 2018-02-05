@@ -1,3 +1,20 @@
+Ahead of the Code In the Schools Data thing meeting on Wednesday, I went and picked through a bunch of ideas from this page from Harvard's Data Smart City's thing:
+
+http://datasmart.ash.harvard.edu/news/article/how-can-data-and-analytics-be-used-to-enhance-city-operations-723
+
+I tried to pull out the ones that I thought fit some broad categories that might be suitable for this event.
+
+- Can we predict the time and location of certain types of calls for service?
+
+- Can we use smart meter or telematics data in novel ways?
+
+- What can we do about revenue collection activities in the city?
+
+- Can we prioritize for inspection things that are likely to lead to an enforcement action?
+
+Leveraging sources of data like
+
+
 Can we predict the time and location of certain types of 311 calls for service?
 - Where are potholes located?
 - Where are rodent infestations most likely?
