@@ -1,25 +1,23 @@
-1/31/2018 - Code in the Schools Data Day - Meeting notes
+## 1/31/2018
 
-Attending
-CIS staff:
-Charlotte
-Gretchen
-Diane
+### Attending
+* Charlotte
+* Gretchen
+* Diane
+* Rob Mealey
+* Eric Harley
+* Raven Jones, CareFirst BlueCross (MPH in Epidemiology)
+* John Glorioso, Staq
 
-Rob Mealey
-Eric Harley
+Note: DGS people couldn’t make it to this meeting, will be at the next meeting (2/7)
 
-Raven Jones, CareFirst BlueCross (MPH in Epidemiology)
-John Glorioso, Staq
-
-DGS people couldn’t make it to this meeting, will be at the next meeting (2/7)
-
-Bottom Line:
-- Event is Saturday, March 24th, 9–4
+### Bottom Line:
+- Event is Saturday, March 24th, 9am – 4pm
 - Shoot for 30-40 students, teams of 3-5, goal: 6-10 projects to work
 - Action item for next meeting is to brainstorm problem statements and datasets that we can shape for the event.
 
-----
+***
+
 1. Talked about the history of previous events held or attended by CIS students
 - First data dive
 - Second data dive
@@ -36,7 +34,7 @@ With this event, CIS would like to replicate something like that experience
 
 
 2. Target participants skill set
--Mainly high school kids aged 14-18
+- Mainly high school kids aged 14-18
 - Prodigy students (20 of them), some doing python track, other doing web development (JavaScript), and game design (Unity game engine, C#)
 - CIS Partnership with the dept of general services. Use python a lot to do their work, trying to get those students working with that there.
 - Recruiting through teacher partners and community partners, possible some students have no data science background
