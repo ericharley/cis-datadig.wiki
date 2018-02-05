@@ -46,6 +46,12 @@ https://www.cs.hmc.edu/twiki/bin/view/CS5/SoundsGoodLab
 I would recommend checking out Anaconda (the free version) to setup an environment for Python and to manage the packages and add-ons. It can become overwhelming quickly.
 
 
+https://www.datacamp.com/community/tutorials/scikit-learn-tutorial-baseball-1
+
+
+https://www.kaggle.com/datasets
+
+
 
 data_hacking
 ============
