@@ -17,8 +17,9 @@ A related question has to do with the sources of the 311 calls
 - Which properties cause the most problems?
 - How can housing violations data be used to reduce blight?
 
-
 New sources of data to leverage
+- Social media: twitter, facebook, instagram
+- Yelp
 
 Can we use smart meter or telematics data to increase the functioning of infrastructure?
 - How can sensors help reduce water leaks and detect bursts? 
@@ -55,6 +56,3 @@ Route Planning
 
 
 Data sources
-311 calls
-social media
-yelp
